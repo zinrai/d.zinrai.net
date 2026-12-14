@@ -1,6 +1,6 @@
 baseURL = "/"
 relativeurls = true
-languageCode = "ja"
+locale = "ja"
 title = "command not found:"
 theme = "hugo-minimal"
 
