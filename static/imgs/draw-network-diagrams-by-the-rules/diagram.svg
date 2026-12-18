@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="540" viewBox="0 0 380 540">
+  <style>
+    .node { fill: white; stroke: black; stroke-width: 1; }
+    .node-label { font-family: sans-serif; font-size: 11px; text-anchor: middle; dominant-baseline: central; }
+    .edge { stroke: black; fill: none; }
+    .edge-label { font-family: sans-serif; font-size: 10px; text-anchor: middle; }
+    .group { fill: #f2f2f2; stroke: none; }
+    .group-label { font-family: sans-serif; font-size: 11px; fill: #555; }
+  </style>
+  <line class="edge" x1="190" y1="130" x2="190" y2="270"/>
+  <line class="edge" x1="190" y1="270" x2="190" y2="410"/>
+  <text class="edge-label" x="190" y="337">lan</text>
+  <rect class="node" x="110" y="110" width="160" height="40"/>
+  <text class="node-label" x="190" y="130">fw</text>
+  <rect class="node" x="110" y="250" width="160" height="40"/>
+  <text class="node-label" x="190" y="270">sw</text>
+  <ellipse class="node" cx="190" cy="410" rx="90" ry="28"/>
+  <text class="node-label" x="190" y="410">pc</text>
+</svg>
