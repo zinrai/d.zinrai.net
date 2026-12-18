@@ -29,7 +29,7 @@ $ xrandr --output eDP-1 --auto --output DP-1 --auto --above eDP-1 --output HDMI-
 
 ## 使い方
 
-xrandr-wizard がインストールされていることを前提に使い方を説明していきます。
+引数を付けずに起動します。
 
 ```
 $ xrandr-wizard

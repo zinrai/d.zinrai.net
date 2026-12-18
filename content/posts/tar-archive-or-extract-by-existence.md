@@ -22,8 +22,6 @@ $ mkdir archive && tar xzf archive.tar.gz -C archive
 
 ## 使い方
 
-tarbit がインストールされていることを前提に使い方を説明していきます。
-
 アーカイブのファイル名を1つ渡します。 `output` ディレクトリがあれば、 `output.tar.gz` を作ります。
 
 ```

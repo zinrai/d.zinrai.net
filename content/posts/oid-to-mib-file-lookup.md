@@ -31,11 +31,13 @@ $ grep -l 'SNMPv2-MIB DEFINITIONS' ./mibs/*
 
 ## 使い方
 
-libsnmp-perl がインストールされていることを前提に使い方を説明していきます。 Docker イメージも用意しています。
+MIB ファイルの読み込みに libsnmp-perl を使うので、インストールしておきます。
 
 ```
 $ sudo apt-get install libsnmp-perl
 ```
+
+libsnmp-perl をインストールせずに使えるように、 Docker イメージも用意しています。
 
 OID かシンボル名と、 MIB ファイルを置いているディレクトリを指定します。
 

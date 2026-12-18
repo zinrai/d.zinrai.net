@@ -63,8 +63,6 @@ $ sudo machinectl start web1
 
 ## 使い方
 
-decnspawn がインストールされていて、コンテナの元になる rootfs を `/var/lib/machines/trixie` に用意してあることを前提に使い方を説明していきます。 rootfs の作り方は [README](https://github.com/zinrai/decnspawn) を参照してください。
-
 ブリッジとコンテナを YAML ファイルで宣言します。ここでは、外に出られる `br0` と、コンテナ同士だけがつながる `internal0` を用意し、 `web1` を両方に、 `db1` を `internal0` だけにつないでいます。
 
 ```yaml
@@ -91,6 +89,8 @@ containers:
       - bridge: internal0
         ipv4_address: 192.168.200.20/24
 ```
+
+`base` には、 `/var/lib/machines/` に用意しておいた、コンテナの元になる rootfs の名前を指定します。
 
 コンテナとブリッジを作成して、起動します。
 

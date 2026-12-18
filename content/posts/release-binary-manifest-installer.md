@@ -28,8 +28,6 @@ $ rm -rf linux-amd64 helm-v4.2.2-linux-amd64.tar.gz
 
 ## 使い方
 
-Python 3.11 以降と eget がインストールされていることを前提に使い方を説明していきます。
-
 インストールしたいバイナリを TOML ファイルで宣言します。 `[tools.<name>]` の `<name>` が、インストール先に置かれるファイル名になります。
 
 ```toml

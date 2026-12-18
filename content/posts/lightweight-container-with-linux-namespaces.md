@@ -17,8 +17,6 @@ Docker ほどしっかり隔離されていなくても、検証に使うくら�
 
 ## 使い方
 
-コンテナの元になる rootfs を debootstrap で用意してあることを前提に使い方を説明していきます。コンテナをつなぐブリッジは、別に作った [netshed](https://github.com/zinrai/netshed) で用意しておきます。
-
 コンテナを YAML で宣言します。
 
 ```yaml
@@ -29,6 +27,8 @@ containers:
       - bridge: vm0
         address: 10.0.1.1/24
 ```
+
+`rootfs` には debootstrap で用意しておいた rootfs を、 `bridge` には別に作った [netshed](https://github.com/zinrai/netshed) で用意しておいたブリッジを指定します。
 
 コンテナを作成して起動し、中でコマンドを実行します。
 

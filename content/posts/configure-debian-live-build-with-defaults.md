@@ -23,8 +23,6 @@ $ lb config --distribution sid --architecture amd64 --binary-images iso-hybrid -
 
 ## 使い方
 
-live-build がインストールされていて、 deblive-config のリポジトリを clone してあることを前提に使い方を説明していきます。
-
 空のディレクトリで、追加するパッケージを指定して deblive-config を実行します。
 
 ```

@@ -35,8 +35,6 @@ $ openssl x509 -req -in alice.csr -CA ca.crt -CAkey ca.key -CAcreateserial \
 
 ## 使い方
 
-ephemeral-ca がインストールされていることを前提に使い方を説明していきます。
-
 出力先のディレクトリと、サーバー証明書に入れる名前、クライアント証明書の名前を指定します。
 
 ```

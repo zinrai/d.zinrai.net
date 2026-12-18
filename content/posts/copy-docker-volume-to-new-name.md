@@ -22,8 +22,6 @@ $ docker run --rm -v postgres_data:/src:ro -v postgres_data_v18:/dst busybox cp 
 
 ## 使い方
 
-docker コマンドが使えることを前提に使い方を説明していきます。
-
 コピー元とコピー先のボリューム名を指定します。
 
 ```
